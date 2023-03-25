@@ -4,3 +4,4 @@
  - [NoneBot2](https://github.com/nonebot/nonebot2)
 
 [File 「文档」](https://github.com/Umamusume-Agnes-Digital/nonebot_plugin_l4d2_server/wiki/%E6%96%87%E6%A1%A3)
+[File 「BUG反馈」](https://github.com/Umamusume-Agnes-Digital/nonebot_plugin_l4d2_server/wiki/BUG%E5%8F%8D%E9%A6%88)
