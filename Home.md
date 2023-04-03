@@ -8,3 +8,5 @@
 [File 「BUG反馈」](https://github.com/Umamusume-Agnes-Digital/nonebot_plugin_l4d2_server/wiki/BUG%E5%8F%8D%E9%A6%88)
 
 [File 「效果展示」](https://github.com/Umamusume-Agnes-Digital/nonebot_plugin_l4d2_server/wiki/%E6%95%88%E6%9E%9C%E5%B1%95%E7%A4%BA)
+
+[File 「新文档（暂未完成）」](https://umamusume-agnes-digital.github.io/l4d2)
