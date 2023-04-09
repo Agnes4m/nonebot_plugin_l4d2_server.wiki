@@ -27,6 +27,9 @@
         cd rar
         sudo make
 
+        # 7z压缩包
+        sudo apt install patool
+
 ## 依赖问题
 
         Q:UnicodeDecodeError: 'utf-8' codec can't decode byte 0xd0 in position xxx: invalid continuation byte
